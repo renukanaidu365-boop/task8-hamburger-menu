@@ -1,0 +1,249 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* ========== NAVBAR ========== */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background-color: white;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    position: relative;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #4a6fa5;
+}
+
+.username {
+    font-size: 18px;
+    color: #333;
+}
+
+/* Desktop Menu - visible by default */
+.desktop-menu {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    margin-left: auto;
+    margin-right: 20px;
+}
+
+.desktop-menu a {
+    text-decoration: none;
+    color: #333;
+    font-size: 16px;
+}
+
+.desktop-menu a:hover {
+    color: #4a6fa5;
+}
+
+/* Hamburger Button - hidden by default */
+.hamburger {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 28px;
+    cursor: pointer;
+    color: #333;
+    padding: 5px 10px;
+}
+
+/* Mobile Menu - hidden by default */
+.mobile-menu {
+    display: none;
+    position: absolute;
+    top: 70px;
+    right: 30px;
+    background-color: white;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    border-radius: 5px;
+    width: 200px;
+    z-index: 100;
+}
+
+.mobile-menu ul {
+    list-style: none;
+    padding: 10px 0;
+}
+
+.mobile-menu li {
+    padding: 12px 20px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.mobile-menu li:last-child {
+    border-bottom: none;
+}
+
+.mobile-menu a {
+    text-decoration: none;
+    color: #333;
+    font-size: 16px;
+    display: block;
+}
+
+.mobile-menu li:hover {
+    background-color: #f5f5f5;
+}
+
+.hamburger:focus + .mobile-menu {
+    display: block;
+}
+
+.mobile-menu:focus-within {
+    display: block;
+}
+
+/* ========== HERO SECTION ========== */
+.hero {
+    background: linear-gradient(135deg, #f5f7fa 0%, #e9edf5 100%);
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    padding: 40px;
+}
+
+.hero-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.hero h1 {
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    display: block;
+    font-size: 42px;
+    line-height: 1.2;
+}
+
+.line1, .line2, .line3 {
+    color: #333;
+}
+
+.line3 {
+    color: #4a6fa5;
+    font-weight: bold;
+}
+
+.hero p {
+    margin-bottom: 30px;
+}
+
+.hero p span {
+    display: block;
+    font-size: 16px;
+    line-height: 1.8;
+    color: #666;
+}
+
+.desc1, .desc2, .desc3, .desc4 {
+    margin-bottom: 5px;
+}
+
+.book-btn {
+    background-color: #4a6fa5;
+    color: white;
+    border: none;
+    padding: 15px 40px;
+    font-size: 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.book-btn:hover {
+    background-color: #3a5982;
+}
+
+/* ========== MOBILE VIEW (below 768px) ========== */
+@media screen and (max-width: 768px) {
+    /* Hide desktop menu */
+    .desktop-menu {
+        display: none;
+    }
+    
+    /* Show hamburger icon */
+    .hamburger {
+        display: block;
+        order: 3;
+    }
+    
+    /* Adjust navbar for mobile */
+    .navbar {
+        padding: 15px 20px;
+    }
+    
+    .logo {
+        font-size: 20px;
+    }
+    
+    .username {
+        font-size: 16px;
+        margin-right: auto;
+        margin-left: 15px;
+    }
+    
+    /* Adjust mobile menu position */
+    .mobile-menu {
+        right: 20px;
+        width: 180px;
+        top: 65px;
+    }
+    
+    /* Hero section adjustments */
+    .hero {
+        padding: 30px 20px;
+        min-height: auto;
+    }
+    
+    .hero h1 span {
+        font-size: 32px;
+    }
+    
+    .hero p span {
+        font-size: 14px;
+    }
+    
+    .book-btn {
+        padding: 12px 30px;
+        font-size: 16px;
+    }
+}
+
+/* ========== SMALL MOBILE (below 480px) ========== */
+@media screen and (max-width: 480px) {
+    .hero h1 span {
+        font-size: 26px;
+    }
+    
+    .hero p span {
+        font-size: 13px;
+    }
+    
+    .mobile-menu {
+        width: 160px;
+        right: 10px;
+    }
+    
+    .logo {
+        font-size: 18px;
+    }
+    
+    .username {
+        font-size: 14px;
+    }
+}
